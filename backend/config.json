@@ -1,0 +1,9 @@
+{
+    "transcription_provider": "local",
+    "whisper_model": "large-v3",
+    "model_dir": "E:/Trae_project",
+    "ffmpeg_path": "E:/ffmpeg/bin/ffmpeg.exe",
+    "openai_api_key": "",
+    "openai_base_url": "https://api.openai.com/v1",
+    "deepl_api_key": ""
+}

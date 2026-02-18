@@ -1,0 +1,4 @@
+/* 使用 PostCSS 插件处理 Tailwind 指令，原 @tailwind base; 保持不变 */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
